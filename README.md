@@ -45,14 +45,3 @@
 ## 🌐 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jawad-ul-bahar-041014311)
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jawad-Ul-Bahar&show_icons=true&theme=tokyonight&hide_border=true" alt="Jawad's GitHub stats" />
-  <img src="https://streak-stats.demolab.com/?user=Jawad-Ul-Bahar&theme=tokyonight&hide_border=true" alt="Jawad's contribution streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jawad-Ul-Bahar&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</p>
