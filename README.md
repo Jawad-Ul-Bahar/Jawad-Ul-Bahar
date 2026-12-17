@@ -8,8 +8,8 @@
 
 - 🤖 I build **AI-powered software** — chatbots, automation tools, and intelligent systems that do real work for businesses, not demos.
 - 🧠 My core is **Python**: applied machine learning, document intelligence (OCR), and automation that saves hours of manual work.
-- ⚡ I ship complete products end to end — **AI layer, API, database, and interface** — web applications and desktop software, from first idea to a system people actually use.
-- 🎓 Higher Diploma in Software Engineering from **Aptech**. Internship experience at **SciteForte**.
+- ⚡ I ship complete products end to end — **AI layer, API, database, and interface** — web applications and custom software, from first idea to a system people actually use.
+- 🎓 Higher Diploma in Software Engineering from **Aptech**. Internship experience at **Scitforte**.
 - 💼 Currently focused on **freelance client work** — especially AI automation and smart business tools with measurable value.
 
 ## 🛠️ What I Can Build for You
@@ -18,7 +18,7 @@
 - **Machine-learning features** — prediction, classification, OCR, and data-driven decision support inside your product
 - **Web applications** — business systems, e-commerce, admin dashboards, booking and management systems
 - **APIs & backends** — FastAPI / Django with authentication, clean data models, and SQL & MongoDB
-- **Desktop applications** — point-of-sale, inventory, and internal business tools
+- **Custom software** — point-of-sale, inventory, and internal business tools
 
 ## 🚀 Featured Projects
 
@@ -27,9 +27,9 @@
 | [**ClientHunter**](https://github.com/Jawad-Ul-Bahar/ClientHunter) | AI-assisted B2B lead discovery for businesses without websites — map + social search, lead scoring, pipeline, and manual-review outreach preparation. Private product; source available on request. Demo video and screenshots in the repo. | Python · FastAPI · SQLite |
 | [**AssureX Claim Engine**](https://github.com/Jawad-Ul-Bahar/AssureX-Claim-Engine) | Warranty-claim adjudication platform with dual ML models, OCR document reading, and duplicate detection. Aptech Techwiz team project — I was project lead / core maintainer and contributed the largest share of the work. | Python · FastAPI · XGBoost · Keras · OCR |
 | [**Online-Pharma**](https://github.com/Jawad-Ul-Bahar/Online-Pharma) | Pharmaceutical platform with product catalog, authentication, careers, quote requests, and admin panel. | Full-stack web app · SQL |
-| [**EventSphere**](https://github.com/Jawad-Ul-Bahar/Collage-Events) | College event management with QR attendance, analytics, and certificate generation. | Full-stack web app · SQL |
+| [**EventSphere**](https://github.com/Jawad-Ul-Bahar/EventSphere) | College event management with QR attendance, analytics, and certificate generation. | Full-stack web app · SQL |
 | [**Vaccination Management System**](https://github.com/Jawad-Ul-Bahar/Vaccination-Management-System) | Three-role system for parents, hospitals, and administrators — appointments and vaccine inventory. | Full-stack web app · SQL |
-| [**ZUFÉ E-commerce**](https://github.com/Jawad-Ul-Bahar/E-commerce-store) | Full online store — catalog, cart, wishlist, ratings, orders, and admin. | Full-stack web app · SQL |
+| [**ZUFÉ E-commerce**](https://github.com/Jawad-Ul-Bahar/ZUFE-Fashion-Store) | Full online store — catalog, cart, wishlist, ratings, orders, and admin. | Full-stack web app · SQL |
 
 ## 💻 Tech Stack
 
@@ -44,4 +44,4 @@
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jawad-ul-bahar-041014311)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jawadulbahar)
