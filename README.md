@@ -4,6 +4,10 @@
   Karachi, Pakistan · Open to freelance projects and full-time roles
 </p>
 
+<p align="center">
+  <strong>🌐 Live portfolio: <a href="https://jawad-portfolio-nine.vercel.app">jawad-portfolio-nine.vercel.app</a></strong>
+</p>
+
 ## 🧑‍💻 About Me
 
 - 🤖 I build **AI-powered software** — chatbots, automation tools, and intelligent systems that do real work for businesses, not demos.
