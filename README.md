@@ -10,10 +10,10 @@
 
 ## 🧑‍💻 About Me
 
-- 🤖 I build **AI-powered software** — chatbots, automation tools, and intelligent systems that do real work for businesses, not demos.
+- 🤖 I build **AI-powered software** — chatbots, automation tools, and intelligent systems designed to solve real business problems.
 - 🧠 My core is **Python**: applied machine learning, document intelligence (OCR), and automation that saves hours of manual work.
-- ⚡ I ship complete products end to end — **AI layer, API, database, and interface** — web applications and custom software, from first idea to a system people actually use.
-- 🎓 Higher Diploma in Software Engineering from **Aptech**. Internship experience at **Scitforte**.
+- ⚡ I ship complete products end to end — **AI layer, API, database, and interface** — web applications and custom software, from first idea to a complete, runnable system.
+- 🎓 Completing a Higher Diploma in Software Engineering at **Aptech** (Jan 2027). Internship experience at **Scitforte**.
 - 💼 Currently focused on **freelance client work** — especially AI automation and smart business tools with measurable value.
 
 ## 🛠️ What I Can Build for You
@@ -28,6 +28,8 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**Portfolio Website**](https://jawadulbahar.vercel.app) | Live portfolio with project showcase, certificate panel, contact forms, and the PortfolioMind assistant. Source: [jawad-portfolio](https://github.com/Jawad-Ul-Bahar/jawad-portfolio). | React · Vite · Vercel |
+| [**PortfolioMind**](https://github.com/Jawad-Ul-Bahar/PortfolioMind) | AI portfolio assistant using retrieval over curated knowledge (135 entries, 26/26 tests) — answers questions about my work, skills, and projects, with a strict confidence gate and contact fallback. Live on my portfolio. | Python · JavaScript · Curated knowledge retrieval |
 | [**ClientHunter**](https://github.com/Jawad-Ul-Bahar/ClientHunter) | AI-assisted B2B lead discovery for businesses without websites — map + social search, lead scoring, pipeline, and manual-review outreach preparation. Private product; source available on request. Demo video and screenshots in the repo. | Python · FastAPI · SQLite |
 | [**AssureX Claim Engine**](https://github.com/Jawad-Ul-Bahar/AssureX-Claim-Engine) | Warranty-claim adjudication platform with dual ML models, OCR document reading, and duplicate detection. Aptech Techwiz team project — I was project lead / core maintainer and contributed the largest share of the work. | Python · FastAPI · XGBoost · Keras · OCR |
 | [**Online-Pharma**](https://github.com/Jawad-Ul-Bahar/Online-Pharma) | Pharmaceutical platform with product catalog, authentication, careers, quote requests, and admin panel. | Full-stack web app · SQL |
